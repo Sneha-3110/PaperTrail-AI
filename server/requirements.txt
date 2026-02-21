@@ -1,0 +1,23 @@
+# --- Core API Framework (The "Express.js" replacement) ---
+fastapi==0.110.0        # The web framework
+uvicorn[standard]==0.27.1 # The server (like nodemon/node)
+pydantic==2.6.3         # Data validation (Schema enforcement)
+python-dotenv==1.0.1    # To read .env files (API keys)
+python-multipart==0.0.9 # To handle file uploads (PDFs)
+
+# --- AI & Orchestration (The "Brain") ---
+langgraph==0.0.26       # State machine for "loops" (Deep Mode)
+langchain==0.3.0        # Core AI framework
+langchain-openai==0.3.0 # OpenAI specific integration
+langchain-community==0.3.0 # Community tools (Search, Utils)
+tiktoken==0.6.0         # Token counting (Crucial for "Cost Computation")
+
+# --- Memory & Database (The "Storage") ---
+qdrant-client==1.8.0    # Vector DB client (Required by hackathon)
+
+# --- Tools & Research (The "Hands & Eyes") ---
+tavily-python==0.3.1    # Search engine optimized for LLMs (Better than Google API)
+beautifulsoup4==4.12.3  # Web scraping (To parse blog content)
+pymupdf==1.23.26        # PDF Parser (Best for ArXiv/Technical papers)
+requests==2.31.0        # Standard HTTP requests
+httpx==0.27.0           # Async HTTP requests (Faster for agents)
